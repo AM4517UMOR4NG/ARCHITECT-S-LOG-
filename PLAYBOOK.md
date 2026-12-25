@@ -49,13 +49,18 @@ Before committing any write-up to a public branch:
 - [ ] Tokens, cookies, API keys, CSRF values, emails, and user IDs replaced with `<REDACTED_*>`.
 - [ ] Screenshots cropped (no tabs, bookmarks, or OS paths); HAR/EXIF metadata removed.
 - [ ] No active exploit payloads or automated abuse scripts included.
+- [ ] Run `python3 scripts/check_repo.py` locally (also runs in GitHub Actions on push/PR).
 - [ ] `git diff --cached` and commit history checked before push.
 
 ## 6. Repository Layout
 
 See [`README.md`](README.md) for the full file map:
 
-- `01-start-here/` : scope rules, mental models, lab setup
+- `LOG.md` : dated study and audit log
+- `SECURITY.md` : leak reporting and redaction rules
+- `LICENSE` : MIT license
+- `scripts/` : local stdlib defensive utilities and repo validator
+- `01-start-here/` : scope rules, mental models, lab setup, practice resources
 - `02-workflow/` : four-step audit workflow
 - `03-topics/` : stack-specific notes and code snippets
 - `04-checklists-and-templates/` : checklists, feature triage guide, report and threat-model templates
