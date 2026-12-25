@@ -1,0 +1,21 @@
+# Raw captures and proxy exports
+*.har
+*.pcap
+*.pcapng
+*.burp
+*.saz
+
+# Local secrets and environment files
+*.env
+.env.*
+*.pem
+*.key
+
+# Private working notes and evidence
+scratch/
+evidence/
+private/
+
+# OS metadata
+.DS_Store
+Thumbs.db
